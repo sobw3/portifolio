@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumis Web - Desenvolvimento Full Stack</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    
+    <link rel="stylesheet" href="style-dev.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <a href="index.html" class="back-button" aria-label="Voltar à página inicial">
+        <i class="fa-solid fa-arrow-left"></i>
+    </a>
+
+    <div id="dev-background" class="particles-container"></div>
+    <div class="background-grid"></div>
+
+    <main>
+        <section id="dev-hero">
+            <div class="content-wrapper">
+                <h1 class="dev-title">
+                    <span class="line"><span>Transformando Ideias</span></span>
+                    <span class="line"><span>em <span class="highlight">Código Vivo.</span></span></span>
+                </h1>
+                <p class="dev-subtitle">
+                    Desenvolvedor Full Stack com expertise em criar soluções digitais e físicas que realmente funcionam, unindo design elegante e engenharia de software robusta.
+                </p>
+            </div>
+        </section>
+
+        <section id="dev-stats">
+            <div class="content-wrapper">
+                <div class="stat-card animate-on-scroll">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <p class="stat-number" data-final-value="60">+0%</p> <p class="stat-label">Otimização de Performance</p>
+                </div>
+                <div class="stat-card animate-on-scroll">
+                    <i class="fa-solid fa-bug-slash"></i>
+                    <p class="stat-number" data-final-value="1200">+0</p>
+                    <p class="stat-label">Bugs Corrigidos</p>
+                </div>
+                <div class="stat-card animate-on-scroll">
+                    <i class="fa-solid fa-cogs"></i>
+                    <p class="stat-number" data-final-value="80">+0</p>
+                    <p class="stat-label">APIs Construídas</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="content-wrapper">
+                <h2 class="section-title animate-on-scroll">Meu Arsenal Tecnológico</h2>
+                <div class="skills-grid">
+                    <div class="skill-card animate-on-scroll"><i class="fa-brands fa-html5"></i><p>HTML5</p></div>
+                    <div class="skill-card animate-on-scroll"><i class="fa-brands fa-css3-alt"></i><p>CSS3</p></div>
+                    <div class="skill-card animate-on-scroll"><i class="fa-brands fa-js"></i><p>JavaScript</p></div>
+                    <div class="skill-card animate-on-scroll"><i class="fa-brands fa-react"></i><p>React.js</p></div>
+                    <div class="skill-card animate-on-scroll"><i class="fa-brands fa-node-js"></i><p>Node.js</p></div>
+                    <div class="skill-card animate-on-scroll"><i class="fa-brands fa-php"></i><p>PHP</p></div>
+                    <div class="skill-card animate-on-scroll"><i class="fa-brands fa-laravel"></i><p>Laravel</p></div>
+                    <div class="skill-card animate-on-scroll"><i class="fa-solid fa-database"></i><p>SQL/MySQL</p></div>
+                    <div class="skill-card animate-on-scroll"><i class="fa-brands fa-git-alt"></i><p>Git</p></div>
+                    <div class="skill-card animate-on-scroll"><i class="fa-brands fa-github"></i><p>GitHub</p></div>
+                    <div class="skill-card animate-on-scroll"><i class="fa-brands fa-docker"></i><p>Docker</p></div>
+                    <div class="skill-card animate-on-scroll"><i class="fa-solid fa-server"></i><p>APIs REST</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dev-projects">
+            <div class="content-wrapper">
+                <h2 class="section-title animate-on-scroll">Projetos em Destaque</h2>
+
+                <div class="project-entry featured animate-on-scroll">
+                    <div class="project-media">
+                        <img src="assets/logo-empresa.png" alt="Logo da Empresa Cliente - Vending Machine Autônoma">
+                    </div>
+                    <div class="project-description">
+                        <h3>Vending Machine Autônoma</h3>
+                        <p class="project-subtitle">Maior Cliente: [Nome da Sua Segunda Empresa]</p>
+                        <p>Sistema completo que integra e-commerce a uma vending machine física. A solução inclui <strong>back-end para controle de estoque</strong>, <strong>sistema financeiro</strong> e um painel para <strong>destravamento remoto</strong>.</p>
+                        <p><strong>Hardware & IoT:</strong> Montagem com <strong>Raspberry Pi</strong>, controlando relés e um eletroímã, garantindo uma experiência de compra autônoma e segura.</p>
+                        <div class="tech-tags">
+                            <span>Node.js</span><span>React.js</span><span>API REST</span><span>Raspberry Pi</span><span>IoT</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://instagram.com/sua_empresa" target="_blank" class="project-link"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-entry animate-on-scroll">
+                    <div class="project-media">
+                        <svg id="delivery-map" class="animated-svg" viewBox="0 0 300 300">
+                            <path class="map-bg" d="M50,275 C-50,150 100,-50 250,50 C400,150 350,400 150,250 C-50,100 50,275 50,275 Z" />
+                            <path class="map-route" d="M60 210 C100 100, 200 100, 240 180" />
+                            <g class="motoboy">
+                                <circle class="motoboy-ping" cx="0" cy="0" r="10" />
+                                <circle class="motoboy-dot" cx="0" cy="0" r="5" />
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="project-description">
+                        <h3>App de Delivery & Logística</h3>
+                        <p>Plataforma com <strong>rastreio em tempo real</strong>, otimização de rotas e <strong>sistema financeiro completo</strong> para gestão de pagamentos e comissões.</p>
+                        <div class="tech-tags">
+                            <span>React Native</span><span>Node.js</span><span>Google Maps API</span><span>Socket.IO</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-entry reverse animate-on-scroll">
+                    <div class="project-media">
+                        <svg id="finance-chart" class="animated-svg" viewBox="0 0 300 200">
+                            <g class="bar-group">
+                                <rect class="bar" x="20" y="180" width="40" height="0" data-height="80"/>
+                                <rect class="bar" x="80" y="180" width="40" height="0" data-height="60"/>
+                                <rect class="bar" x="140" y="180" width="40" height="0" data-height="100"/>
+                                <rect class="bar" x="200" y="180" width="40" height="0" data-height="70"/>
+                            </g>
+                            <g class="line-group">
+                                 <path class="line-path" d="M10 170 L50 130 L100 150 L150 120 L200 140 L250 110" />
+                                 <circle class="line-dot" cx="10" cy="170" r="4"/><circle class="line-dot" cx="50" cy="130" r="4"/>
+                                 <circle class="line-dot" cx="100" cy="150" r="4"/><circle class="line-dot" cx="150" cy="120" r="4"/>
+                                 <circle class="line-dot" cx="200" cy="140" r="4"/><circle class="line-dot" cx="250" cy="110" r="4"/>
+                            </g>
+                            <line x1="0" y1="180" x2="300" y2="180" class="axis-line"/>
+                        </svg>
+                    </div>
+                    <div class="project-description">
+                        <h3>Gestão Financeira e Estoque</h3>
+                        <p>SaaS robusto para empresas controlarem <strong>fluxo de caixa, contas e estoque</strong>, com relatórios gerenciais e dashboards que transformam dados em decisões estratégicas.</p>
+                        <div class="tech-tags">
+                            <span>Laravel (PHP)</span><span>Vue.js</span><span>MySQL</span><span>AWS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dev-philosophy">
+             <div class="content-wrapper">
+                <h2 class="section-title animate-on-scroll">Filosofia de Código</h2>
+                <div class="philosophy-grid">
+                    <div class="philosophy-card animate-on-scroll">
+                        <div class="card-icon"><i class="fa-solid fa-star"></i></div>
+                        <div>
+                            <h3>Clean Code</h3>
+                            <p>Escrevo código legível, simples e de fácil manutenção, seguindo os princípios de Robert C. Martin para garantir a longevidade e escalabilidade do software.</p>
+                        </div>
+                    </div>
+                    <div class="philosophy-card animate-on-scroll">
+                        <div class="card-icon"><i class="fa-solid fa-vial-circle-check"></i></div>
+                        <div>
+                            <h3>Test-Driven Development (TDD)</h3>
+                            <p>Adoto a prática de escrever testes antes do código funcional, garantindo maior confiabilidade, menos bugs e um design de software mais robusto.</p>
+                        </div>
+                    </div>
+                    <div class="philosophy-card animate-on-scroll">
+                        <div class="card-icon"><i class="fa-solid fa-users-gear"></i></div>
+                        <div>
+                            <h3>Metodologias Ágeis</h3>
+                            <p>Trabalho com ciclos de desenvolvimento iterativos (Scrum/Kanban), focando em entregas de valor contínuas e na adaptação rápida a novas necessidades.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dev-contact-cta">
+            <div class="content-wrapper">
+                <h2 class="section-title animate-on-scroll">Pronto para Construir o Próximo Grande Projeto?</h2>
+                <p class="animate-on-scroll">Se você tem uma ideia complexa ou precisa de uma solução digital de alto nível, vamos conversar.</p>
+                <a href="https://wa.me/5561984501029?text=Ol%C3%A1%20Lumis,%20gostaria%20de%20discutir%20um%20projeto%20de%20desenvolvimento." target="_blank" class="cta-contact-button animate-on-scroll">
+                    <i class="fa-brands fa-whatsapp"></i> Vamos Conversar!
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/MotionPathPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.4.0/lib/p5.js"></script>
+    <script src="script-dev.js"></script>
+
+</body>
+</html>
